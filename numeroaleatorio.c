@@ -20,5 +20,5 @@ int numeroAleatorio = min + rand() % (max - min + 1);
 printf("O número aleatório é %d", numeroAleatorio);
 
 
-printf("\nCriado por Leonardo Mattoso Torres (https://github.com/otaferreira2202-spec) ");
+printf("\nCriado por Otavio Augusto Sampaio Ferreira (https://github.com/otaferreira2202-spec) ");
 }
